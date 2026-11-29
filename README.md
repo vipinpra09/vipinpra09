@@ -157,12 +157,6 @@ I enjoy engineering useful software, understanding how systems work behind the s
   <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vipinpra09&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages"/>
 </div>
 
-### Contribution activity
-
-<div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vipinpra09&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph"/>
-</div>
-
 ### Contribution snake
 
 <div align="center">
