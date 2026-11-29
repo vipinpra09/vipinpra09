@@ -160,7 +160,7 @@ I enjoy engineering useful software, understanding how systems work behind the s
 ### Contribution activity
 
 <div align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vipinpra09&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vipinpra09&theme=github-compact&hide_border=true&area=true" alt="GitHub contribution activity graph"/>
 </div>
 
 ### Contribution snake
