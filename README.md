@@ -16,6 +16,14 @@
   <img src="https://img.shields.io/github/stars/vipinpra09?label=TOTAL%20STARS&style=flat-square&color=1f6feb" alt="GitHub stars"/>
 </p>
 
+<div align="center">
+  <img src="https://img.shields.io/badge/☕_JAVA-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/SPRING_BOOT-6DB33F?style=flat-square&logo=springboot&logoColor=white" alt="Spring Boot"/>
+  <img src="https://img.shields.io/badge/PYTHON-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/AI%2FML-8A2BE2?style=flat-square&logo=tensorflow&logoColor=white" alt="AI and ML"/>
+  <img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+</div>
+
 ---
 
 ## 👨‍💻 About Me
@@ -35,6 +43,10 @@ I enjoy engineering useful software, understanding how systems work behind the s
 <br clear="right"/>
 
 > **My approach:** Understand the fundamentals. Build the solution. Test the details. Keep improving.
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&section=header&color=0:00C6FF,50:0072FF,100:7F00FF" width="100%" alt="Blue purple section divider"/>
+</div>
 
 ---
 
@@ -77,13 +89,31 @@ I enjoy engineering useful software, understanding how systems work behind the s
 
 <img src="https://skillicons.dev/icons?i=java,python,cpp,js,html,css&theme=dark" alt="Java, Python, C++, JavaScript, HTML and CSS"/>
 
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java"/>
+  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C++"/>
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"/>
+</p>
+
 **Backend & Frameworks**
 
 <img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark" alt="Spring, Node.js and Express"/>
 
+<p>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white" alt="Spring Boot"/>
+  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js"/>
+  <img src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white" alt="Express"/>
+</p>
+
 **Databases**
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" alt="PostgreSQL, MySQL and MongoDB"/>
+
+<p>
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL"/>
+</p>
 
 **AI / ML & Data**
 
@@ -111,6 +141,10 @@ I enjoy engineering useful software, understanding how systems work behind the s
 </details>
 
 ---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&section=header&color=0:00C6FF,50:0072FF,100:7F00FF" width="100%" alt="Blue purple section divider"/>
+</div>
 
 ## 🚀 Selected projects
 
@@ -168,6 +202,10 @@ I enjoy engineering useful software, understanding how systems work behind the s
 </div>
 
 ---
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=rect&height=3&section=header&color=0:00C6FF,50:0072FF,100:7F00FF" width="100%" alt="Blue purple section divider"/>
+</div>
 
 ## 🌐 Find me around the web
 
