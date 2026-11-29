@@ -1,112 +1,192 @@
-<!-- PROFILE HEADER -->
+<!-- VIPIN PRAJAPATI | GitHub Profile README -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=190&section=header&text=Vipin%20Prajapati&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=35&desc=Java%20Backend%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=58&descSize=17&color=0:0f2027,50:203a43,100:2c5364" width="100%" alt="Vipin Prajapati profile banner"/>
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=21&duration=3000&pause=900&color=2F81F7&center=true&vCenter=true&width=700&lines=Hi%2C+I'm+Vipin+Prajapati+%F0%9F%91%8B;B.Tech+CSE+(AI+%26+ML)+Student;Java+Backend+%7C+Spring+Boot+%7C+AI%2FML;Building+projects+and+learning+by+doing" alt="Typing introduction"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=210&section=header&text=VIPIN%20PRAJAPATI&fontSize=44&fontColor=ffffff&fontAlignY=35&animation=fadeIn&desc=JAVA%20BACKEND%20%7C%20AI%2FML%20%7C%20SOFTWARE%20ENGINEERING&descAlignY=57&descSize=16&color=0:081B29,45:123C69,100:2A6F97" alt="Vipin Prajapati profile banner"/>
   <br/>
-  <a href="https://vipin-prajapati-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-0A66C2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="https://www.linkedin.com/in/vipinprajapati7348/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="mailto:vipinpra7348@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&duration=2800&pause=900&color=58A6FF&center=true&vCenter=true&width=760&lines=Hey%2C+I'm+Vipin+%F0%9F%91%8B;B.Tech+CSE+(AI+%26+ML)+Student;Java+%7C+Spring+Boot+%7C+Backend+Engineering;Exploring+Machine+Learning+%26+Generative+AI;Turning+ideas+into+working+software" alt="Animated introduction"/>
+  <br/><br/>
+  <a href="https://vipin-prajapati-portfolio.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/vipinprajapati7348/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:vipinpra7348@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/vipinpra09"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </div>
+
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=vipinpra09&label=PROFILE%20VIEWS&color=1f6feb&style=flat-square" alt="Profile views"/>
+  <img src="https://img.shields.io/github/followers/vipinpra09?label=FOLLOWERS&style=flat-square&color=1f6feb" alt="GitHub followers"/>
+  <img src="https://img.shields.io/github/stars/vipinpra09?label=TOTAL%20STARS&style=flat-square&color=1f6feb" alt="GitHub stars"/>
+</p>
 
 ---
 
 ## 👨‍💻 About Me
 
-<img align="right" src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" width="250" alt="Developer animation"/>
+<img align="right" width="290" src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" alt="Developer coding animation"/>
 
-- 🎓 B.Tech Computer Science & Engineering (AI & ML), **2025–2029**.
-- 💻 Focused on **Java backend development** and building practical software.
-- ⚙️ Working with **Java, Spring Boot, REST APIs, Hibernate, and PostgreSQL**.
+I'm **Vipin Prajapati**, a Computer Science undergraduate specializing in **Artificial Intelligence & Machine Learning** (2025–2029).
+
+I enjoy engineering useful software, understanding how systems work behind the scenes, and turning ideas into projects people can actually use.
+
+- ☕ Building a strong foundation in **Java and Spring Boot backend development**.
+- 🔌 Developing REST APIs, integrating databases, and learning secure application design.
+- 🧠 Practising **Data Structures & Algorithms** and problem solving.
 - 🤖 Exploring **Machine Learning, Generative AI, LLMs, and AI agents**.
-- 🧠 Practising Data Structures & Algorithms and strengthening problem-solving skills.
-- 🚀 Interested in scalable applications, clean code, and real-world engineering.
+- 🛠️ Learning by building, debugging, deploying, and improving real projects.
 
 <br clear="right"/>
 
-> *"Learn continuously. Build consistently. Improve deliberately."*
+> **My approach:** Understand the fundamentals. Build the solution. Test the details. Keep improving.
 
 ---
 
-## 🧰 Tech Stack
+## ⚡ What I'm focused on
 
-### Programming Languages
-<p><img src="https://skillicons.dev/icons?i=java,python,cpp,js,html,css" alt="Java, Python, C++, JavaScript, HTML and CSS"/></p>
-
-### Backend Development
-<p><img src="https://skillicons.dev/icons?i=spring,nodejs,express" alt="Spring Boot, Node.js and Express"/></p>
-
-- **Backend:** Java, Spring Boot, Hibernate, REST APIs
-- **Currently exploring:** Spring Security, API validation, system design and microservices
-
-### Databases
-<p><img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb" alt="PostgreSQL, MySQL and MongoDB"/></p>
-
-### AI / Machine Learning & Data
-<p><img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow" alt="Python, Scikit-learn and TensorFlow"/></p>
-
-- **Data tools:** NumPy, Pandas, Matplotlib
-- **Areas of interest:** Machine Learning, Generative AI, LLMs and AI agents
-
-### Developer Tools & Platforms
-<p><img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel" alt="Git, GitHub, VS Code, Postman, Docker and Vercel"/></p>
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>☕ Backend Engineering</h3>
+      <p>Java · Spring Boot · Hibernate · REST APIs · Spring Security · PostgreSQL</p>
+      <p><sub>Building maintainable APIs, database-backed applications, and secure backend services.</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🤖 AI & Machine Learning</h3>
+      <p>Python · NumPy · Pandas · Scikit-learn · Generative AI · LLMs</p>
+      <p><sub>Learning data workflows, ML fundamentals, model evaluation, and AI-powered applications.</sub></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>🧩 Problem Solving</h3>
+      <p>Java · DSA · OOP · Algorithms</p>
+      <p><sub>Improving logical thinking, coding consistency, and software fundamentals.</sub></p>
+    </td>
+    <td width="50%" valign="top">
+      <h3>🚀 Building & Shipping</h3>
+      <p>Git · GitHub · Postman · Docker · Vercel</p>
+      <p><sub>Taking projects from local development to deployment and iteration.</sub></p>
+    </td>
+  </tr>
+</table>
 
 ---
 
-## 🚀 Featured Projects
+## 🧑‍💻 Technology toolbox
 
-| Project | Description | Repository |
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=java,python,cpp,js,html,css&theme=dark" alt="Java, Python, C++, JavaScript, HTML and CSS"/>
+
+**Backend & Frameworks**
+
+<img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark" alt="Spring, Node.js and Express"/>
+
+**Databases**
+
+<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" alt="PostgreSQL, MySQL and MongoDB"/>
+
+**AI / ML & Data**
+
+<img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow&theme=dark" alt="Python, Scikit-learn and TensorFlow"/>
+
+**Tools & Platforms**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel&theme=dark" alt="Git, GitHub, VS Code, Postman, Docker and Vercel"/>
+
+</div>
+
+<details>
+  <summary><b>View my current technical toolkit</b></summary>
+
+  | Area | Technologies |
+  |---|---|
+  | Languages | Java, Python, C++, JavaScript |
+  | Backend | Spring Boot, Spring Web, Spring Data JPA, Hibernate, Node.js, Express |
+  | API & Security | REST APIs, Postman, JWT, Spring Security (learning) |
+  | Databases | PostgreSQL, MySQL, MongoDB (exploring) |
+  | AI / Data | NumPy, Pandas, Matplotlib, Scikit-learn, Generative AI |
+  | Frontend | HTML, CSS, JavaScript, React (project exposure) |
+  | Tools | Git, GitHub, VS Code, Docker, Vercel |
+
+</details>
+
+---
+
+## 🚀 Selected projects
+
+<div align="center">
+  <a href="https://github.com/vipinpra09/Attendify"><img src="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=Attendify&theme=tokyonight&hide_border=true" alt="Attendify repository card"/></a>
+  <a href="https://github.com/vipinpra09/AirPilot-AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=AirPilot-AI&theme=tokyonight&hide_border=true" alt="AirPilot AI repository card"/></a>
+  <a href="https://github.com/vipinpra09/safesense-ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=safesense-ai&theme=tokyonight&hide_border=true" alt="SafeSense AI repository card"/></a>
+  <a href="https://github.com/vipinpra09/BunkMeter"><img src="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=BunkMeter&theme=tokyonight&hide_border=true" alt="BunkMeter repository card"/></a>
+</div>
+
+### A closer look
+
+| Project | What it does | Technologies |
 |---|---|---|
-| **Attendify** | Attendance management application with a Java Spring Boot backend | [View project](https://github.com/vipinpra09/Attendify) |
-| **BunkMeter** | Lightweight attendance calculator to track attendance and lecture-bunk limits | [View project](https://github.com/vipinpra09/BunkMeter) |
-| **ProjectSetu** | Government project monitoring platform concept focused on project tracking and risk insights | [Explore repositories](https://github.com/vipinpra09?tab=repositories) |
+| [Attendify](https://github.com/vipinpra09/Attendify) | Role-based college attendance platform for admins, teachers, and students, with attendance reports and dashboards. | Java 17, Spring Boot, Spring Security, JWT, PostgreSQL, React, TypeScript |
+| [AirPilot AI](https://github.com/vipinpra09/AirPilot-AI) | Environmental intelligence platform combining air-quality data, forecasts, explainable guidance, and a Gemini-powered assistant. | React, Node.js, Express, PostgreSQL, Gemini, OpenAQ, Open-Meteo |
+| [SafeSense AI](https://github.com/vipinpra09/safesense-ai) | AI-assisted emergency and safety platform with location-aware support and interactive maps. | JavaScript, Node.js, Express, Gemini, Maps API, Vercel |
+| [BunkMeter](https://github.com/vipinpra09/BunkMeter) | Lightweight, no-login attendance calculator for tracking attendance percentage and lecture-bunk limits. | HTML, CSS, JavaScript |
 
-<p align="center"><a href="https://github.com/vipinpra09?tab=repositories"><img src="https://img.shields.io/badge/Explore-All%20Repositories-181717?style=for-the-badge&logo=github&logoColor=white" alt="Explore all repositories"/></a></p>
-
----
-
-## 📚 Currently Learning
-
-- Spring Boot, Hibernate, and production-style REST API development
-- Spring Security and authentication fundamentals
-- PostgreSQL, database design, and query optimization
-- Docker, deployment, and backend system design
-- Data Structures & Algorithms with Java
-- Machine Learning fundamentals, data analysis, and model evaluation
-- Generative AI, LLMs, and AI-powered application development
+<p align="center"><a href="https://github.com/vipinpra09?tab=repositories"><img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-161B22?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories"/></a></p>
 
 ---
 
-## 📊 GitHub Analytics
+## 📖 Learning roadmap
+
+| Topic | Current direction |
+|---|---|
+| Java Backend | Spring Boot, Hibernate, REST API design, validation |
+| Application Security | Authentication, authorization, Spring Security |
+| Databases | PostgreSQL, schema design, SQL and optimization |
+| Engineering | DSA, OOP, system design, microservices |
+| AI / ML | Data preprocessing, supervised learning, model evaluation |
+| Generative AI | LLM integration, prompt design, AI agents |
+| Deployment | Docker fundamentals, cloud deployment, CI/CD basics |
+
+---
+
+## 📈 GitHub dashboard
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=vipinpra09&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="Vipin's GitHub statistics"/>
-  <img width="49%" src="https://github-readme-streak-stats.herokuapp.com?user=vipinpra09&theme=tokyonight&hide_border=true" alt="Vipin's GitHub streak"/>
+  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=vipinpra09&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
+  <img width="49%" src="https://streak-stats.demolab.com?user=vipinpra09&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
   <br/>
-  <img width="70%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vipinpra09&layout=compact&theme=tokyonight&hide_border=true" alt="Most used programming languages"/>
+  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vipinpra09&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+</div>
+
+### Contribution activity
+
+<div align="center">
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vipinpra09&bg_color=0d1117&color=58a6ff&line=1f6feb&point=ffffff&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
+</div>
+
+### Contribution snake
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/vipinpra09/vipinpra09/output/github-contribution-grid-snake-dark.svg"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/vipinpra09/vipinpra09/output/github-contribution-grid-snake.svg"/>
+    <img src="https://raw.githubusercontent.com/vipinpra09/vipinpra09/output/github-contribution-grid-snake.svg" alt="Contribution snake animation"/>
+  </picture>
 </div>
 
 ---
 
-## 🐍 Contribution Snake
+## 🌐 Find me around the web
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/vipinpra09/vipinpra09/output/github-contribution-grid-snake-dark.svg" alt="GitHub contribution snake animation"/>
-</div>
-
----
-
-## 🤝 Let's Connect
-
-<div align="center">
-  <a href="https://github.com/vipinpra09"><img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://www.linkedin.com/in/vipinprajapati7348/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://vipin-prajapati-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Visit-6C47FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="mailto:vipinpra7348@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/vipinpra09"><img src="https://img.shields.io/badge/GitHub-vipinpra09-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
+  <a href="https://www.linkedin.com/in/vipinprajapati7348/"><img src="https://img.shields.io/badge/LinkedIn-Vipin%20Prajapati-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://vipin-prajapati-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-6C47FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="mailto:vipinpra7348@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </div>
 
 <div align="center">
   <br/>
-  ⭐ Thanks for visiting my profile! Feel free to explore my work and connect.
+  **Thanks for stopping by!** If something here interests you, explore a repository or connect with me.
   <br/><br/>
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:0f2027,50:203a43,100:2c5364" width="100%" alt="Footer banner"/>
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:081B29,45:123C69,100:2A6F97" alt="Profile footer"/>
 </div>
