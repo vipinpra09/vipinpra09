@@ -220,7 +220,7 @@ vipin:
 
 <div align="center">
   <br/>
-  **Thanks for stopping by!** Open to collaborating on Java backend, full-stack, and AI/ML projects.
+ Open to collaborating on Java backend, full-stack, and AI/ML projects.
   <br/>
   <sub><a href="https://vipin-prajapati-portfolio.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/vipinprajapati7348/">LinkedIn</a> · <a href="https://leetcode.com/u/vipinpra09/">LeetCode</a> · <a href="mailto:vipinpra7348@gmail.com">Email</a></sub>
   <br/><br/>
