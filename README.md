@@ -39,19 +39,23 @@
 
 <img align="right" width="290" src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" alt="Developer coding animation"/>
 
-I'm **Vipin Prajapati**, a Computer Science undergraduate specializing in **Artificial Intelligence & Machine Learning** (2025–2029).
+I'm **Vipin Prajapati**, a **B.Tech CSE (AI & ML)** undergraduate (2025–2029) who enjoys engineering reliable backend systems and practical AI-powered software.
 
-I enjoy engineering useful software, understanding how systems work behind the scenes, and turning ideas into projects people can actually use.
-
-- ☕ Building a strong foundation in **Java and Spring Boot backend development**.
-- 🔌 Developing REST APIs, integrating databases, and learning secure application design.
-- 🧠 Practising **Data Structures & Algorithms** and problem solving.
-- 🤖 Exploring **Machine Learning, Generative AI, LLMs, and AI agents**.
-- 🛠️ Learning by building, debugging, deploying, and improving real projects.
+- 🎓 **Education:** B.Tech in Computer Science & Engineering (AI & ML)
+- 🔭 **Building:** Scalable **Java & Spring Boot** REST APIs and full-stack web apps
+- 🌱 **Exploring:** **Machine Learning, Generative AI, LLMs, and AI Agents**
+- 🧠 **Practising:** **Data Structures & Algorithms** in Java to sharpen problem solving
+- 🤝 **Open to:** Backend / AI-ML internships, open-source, and collaborative builds
 
 <br clear="right"/>
 
-> **My approach:** Understand the fundamentals. Build the solution. Test the details. Keep improving.
+```yaml
+vipin:
+  role: Backend & AI/ML Developer
+  core_stack: [Java, Spring Boot, Python, PostgreSQL]
+  currently_exploring: [Spring Security, System Design, LLM Agents]
+  mindset: "Understand the fundamentals. Build the solution. Test the details. Keep improving."
+```
 
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=3&section=header&color=0:00C6FF,50:0072FF,100:7F00FF" width="100%" alt="Blue purple section divider"/>
