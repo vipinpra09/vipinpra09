@@ -24,6 +24,15 @@
   <img src="https://img.shields.io/badge/POSTGRESQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
 </div>
 
+<p align="center">
+  <a href="#-about-me">About</a> ·
+  <a href="#-what-im-focused-on">Focus</a> ·
+  <a href="#-technology-toolbox">Toolbox</a> ·
+  <a href="#-selected-projects">Projects</a> ·
+  <a href="#-learning-roadmap">Roadmap</a> ·
+  <a href="#-github-dashboard">Stats</a>
+</p>
+
 ---
 
 ## 👨‍💻 About Me
@@ -87,23 +96,43 @@ I enjoy engineering useful software, understanding how systems work behind the s
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=java,python,cpp,js,html,css&theme=dark" alt="Java, Python, C++, JavaScript, HTML and CSS"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=java,python,cpp,js,html,css&theme=dark"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=java,python,cpp,js,html,css&theme=light"/>
+  <img src="https://skillicons.dev/icons?i=java,python,cpp,js,html,css&theme=dark" alt="Java, Python, C++, JavaScript, HTML and CSS"/>
+</picture>
 
 **Backend & Frameworks**
 
-<img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark" alt="Spring, Node.js and Express"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=spring,nodejs,express&theme=light"/>
+  <img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark" alt="Spring, Node.js and Express"/>
+</picture>
 
 **Databases**
 
-<img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" alt="PostgreSQL, MySQL and MongoDB"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=light"/>
+  <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" alt="PostgreSQL, MySQL and MongoDB"/>
+</picture>
 
 **AI / ML & Data**
 
-<img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow&theme=dark" alt="Python, Scikit-learn and TensorFlow"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=python,sklearn,tensorflow&theme=dark"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=python,sklearn,tensorflow&theme=light"/>
+  <img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow&theme=dark" alt="Python, Scikit-learn and TensorFlow"/>
+</picture>
 
 **Tools & Platforms**
 
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel&theme=dark" alt="Git, GitHub, VS Code, Postman, Docker and Vercel"/>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel&theme=dark"/>
+  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel&theme=light"/>
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman,docker,vercel&theme=dark" alt="Git, GitHub, VS Code, Postman, Docker and Vercel"/>
+</picture>
 
 </div>
 

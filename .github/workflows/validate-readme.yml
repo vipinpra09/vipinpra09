@@ -1,0 +1,41 @@
+name: Validate README
+
+on:
+  push:
+    branches:
+      - main
+    paths:
+      - "README.md"
+      - ".github/workflows/validate-readme.yml"
+  pull_request:
+    paths:
+      - "README.md"
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Check balanced HTML tags in README.md
+        run: |
+          python3 - <<'EOF'
+          import re
+          from pathlib import Path
+
+          text = Path("README.md").read_text(encoding="utf-8")
+          tags = ["div", "picture", "table", "tr", "td", "details", "summary", "p", "a"]
+          errors = []
+
+          for tag in tags:
+              opens = len(re.findall(rf"<{tag}(?:\s|>)", text))
+              closes = len(re.findall(rf"</{tag}>", text))
+              if opens != closes:
+                  errors.append(f"<{tag}> mismatch: {opens} open vs {closes} close")
+
+          if errors:
+              raise SystemExit("\n".join(errors))
+
+          print("All HTML tags in README.md are balanced.")
+          EOF
