@@ -89,31 +89,13 @@ I enjoy engineering useful software, understanding how systems work behind the s
 
 <img src="https://skillicons.dev/icons?i=java,python,cpp,js,html,css&theme=dark" alt="Java, Python, C++, JavaScript, HTML and CSS"/>
 
-<p>
-  <img src="https://img.shields.io/badge/Java-ED8B00?style=flat&logo=openjdk&logoColor=white" alt="Java"/>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white" alt="C++"/>
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat&logo=javascript&logoColor=black" alt="JavaScript"/>
-</p>
-
 **Backend & Frameworks**
 
 <img src="https://skillicons.dev/icons?i=spring,nodejs,express&theme=dark" alt="Spring, Node.js and Express"/>
 
-<p>
-  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=flat&logo=springboot&logoColor=white" alt="Spring Boot"/>
-  <img src="https://img.shields.io/badge/Node.js-339933?style=flat&logo=nodedotjs&logoColor=white" alt="Node.js"/>
-  <img src="https://img.shields.io/badge/Express-000000?style=flat&logo=express&logoColor=white" alt="Express"/>
-</p>
-
 **Databases**
 
 <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&theme=dark" alt="PostgreSQL, MySQL and MongoDB"/>
-
-<p>
-  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white" alt="PostgreSQL"/>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat&logo=mysql&logoColor=white" alt="MySQL"/>
-</p>
 
 **AI / ML & Data**
 
@@ -149,10 +131,34 @@ I enjoy engineering useful software, understanding how systems work behind the s
 ## 🚀 Selected projects
 
 <div align="center">
-  <a href="https://github.com/vipinpra09/Attendify"><img src="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=Attendify&theme=tokyonight&hide_border=true" alt="Attendify repository card"/></a>
-  <a href="https://github.com/vipinpra09/AirPilot-AI"><img src="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=AirPilot-AI&theme=tokyonight&hide_border=true" alt="AirPilot AI repository card"/></a>
-  <a href="https://github.com/vipinpra09/safesense-ai"><img src="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=safesense-ai&theme=tokyonight&hide_border=true" alt="SafeSense AI repository card"/></a>
-  <a href="https://github.com/vipinpra09/BunkMeter"><img src="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=BunkMeter&theme=tokyonight&hide_border=true" alt="BunkMeter repository card"/></a>
+  <a href="https://github.com/vipinpra09/Attendify">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=Attendify&theme=tokyonight&hide_border=true"/>
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=Attendify&theme=default&hide_border=true"/>
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=Attendify&theme=tokyonight&hide_border=true" alt="Attendify repository card"/>
+    </picture>
+  </a>
+  <a href="https://github.com/vipinpra09/AirPilot-AI">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=AirPilot-AI&theme=tokyonight&hide_border=true"/>
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=AirPilot-AI&theme=default&hide_border=true"/>
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=AirPilot-AI&theme=tokyonight&hide_border=true" alt="AirPilot AI repository card"/>
+    </picture>
+  </a>
+  <a href="https://github.com/vipinpra09/safesense-ai">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=safesense-ai&theme=tokyonight&hide_border=true"/>
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=safesense-ai&theme=default&hide_border=true"/>
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=safesense-ai&theme=tokyonight&hide_border=true" alt="SafeSense AI repository card"/>
+    </picture>
+  </a>
+  <a href="https://github.com/vipinpra09/BunkMeter">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=BunkMeter&theme=tokyonight&hide_border=true"/>
+      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=BunkMeter&theme=default&hide_border=true"/>
+      <img src="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=BunkMeter&theme=tokyonight&hide_border=true" alt="BunkMeter repository card"/>
+    </picture>
+  </a>
 </div>
 
 ### A closer look
@@ -185,10 +191,22 @@ I enjoy engineering useful software, understanding how systems work behind the s
 ## 📈 GitHub dashboard
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=vipinpra09&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
-  <img width="49%" src="https://streak-stats.demolab.com?user=vipinpra09&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=vipinpra09&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=vipinpra09&show_icons=true&include_all_commits=true&rank_icon=github&theme=default&hide_border=true"/>
+    <img width="49%" src="https://github-readme-stats.vercel.app/api?username=vipinpra09&show_icons=true&include_all_commits=true&rank_icon=github&theme=tokyonight&hide_border=true" alt="GitHub statistics"/>
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=vipinpra09&theme=tokyonight&hide_border=true"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=vipinpra09&theme=default&hide_border=true"/>
+    <img width="49%" src="https://streak-stats.demolab.com?user=vipinpra09&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
+  </picture>
   <br/>
-  <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vipinpra09&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vipinpra09&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
+    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vipinpra09&layout=compact&langs_count=8&theme=default&hide_border=true"/>
+    <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vipinpra09&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages"/>
+  </picture>
 </div>
 
 ### Contribution snake
@@ -207,18 +225,11 @@ I enjoy engineering useful software, understanding how systems work behind the s
   <img src="https://capsule-render.vercel.app/api?type=rect&height=3&section=header&color=0:00C6FF,50:0072FF,100:7F00FF" width="100%" alt="Blue purple section divider"/>
 </div>
 
-## 🌐 Find me around the web
-
-<div align="center">
-  <a href="https://github.com/vipinpra09"><img src="https://img.shields.io/badge/GitHub-vipinpra09-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
-  <a href="https://www.linkedin.com/in/vipinprajapati7348/"><img src="https://img.shields.io/badge/LinkedIn-Vipin%20Prajapati-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://vipin-prajapati-portfolio.vercel.app/"><img src="https://img.shields.io/badge/Portfolio-Explore-6C47FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
-  <a href="mailto:vipinpra7348@gmail.com"><img src="https://img.shields.io/badge/Email-Get%20in%20touch-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
-</div>
-
 <div align="center">
   <br/>
-  **Thanks for stopping by!** If something here interests you, explore a repository or connect with me.
+  **Thanks for stopping by!** Open to collaborating on Java backend, full-stack, and AI/ML projects.
+  <br/>
+  <sub><a href="https://vipin-prajapati-portfolio.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/vipinprajapati7348/">LinkedIn</a> · <a href="mailto:vipinpra7348@gmail.com">Email</a></sub>
   <br/><br/>
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:081B29,45:123C69,100:2A6F97" alt="Profile footer"/>
 </div>
