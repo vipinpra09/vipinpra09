@@ -29,7 +29,6 @@
   <a href="#-about-me">About</a> ·
   <a href="#-what-im-focused-on">Focus</a> ·
   <a href="#-technology-toolbox">Toolbox</a> ·
-  <a href="#-selected-projects">Projects</a> ·
   <a href="#-learning-roadmap">Roadmap</a> ·
   <a href="#-github-dashboard">Stats</a>
 </p>
@@ -158,52 +157,6 @@ I enjoy engineering useful software, understanding how systems work behind the s
   <img src="https://capsule-render.vercel.app/api?type=rect&height=3&section=header&color=0:00C6FF,50:0072FF,100:7F00FF" width="100%" alt="Blue purple section divider"/>
 </div>
 
-## 🚀 Selected projects
-
-<div align="center">
-  <a href="https://github.com/vipinpra09/Attendify">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=Attendify&theme=tokyonight&hide_border=true"/>
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=Attendify&theme=default&hide_border=true"/>
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=Attendify&theme=tokyonight&hide_border=true" alt="Attendify repository card"/>
-    </picture>
-  </a>
-  <a href="https://github.com/vipinpra09/AirPilot-AI">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=AirPilot-AI&theme=tokyonight&hide_border=true"/>
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=AirPilot-AI&theme=default&hide_border=true"/>
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=AirPilot-AI&theme=tokyonight&hide_border=true" alt="AirPilot AI repository card"/>
-    </picture>
-  </a>
-  <a href="https://github.com/vipinpra09/safesense-ai">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=safesense-ai&theme=tokyonight&hide_border=true"/>
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=safesense-ai&theme=default&hide_border=true"/>
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=safesense-ai&theme=tokyonight&hide_border=true" alt="SafeSense AI repository card"/>
-    </picture>
-  </a>
-  <a href="https://github.com/vipinpra09/BunkMeter">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=BunkMeter&theme=tokyonight&hide_border=true"/>
-      <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=BunkMeter&theme=default&hide_border=true"/>
-      <img src="https://github-readme-stats.vercel.app/api/pin/?username=vipinpra09&repo=BunkMeter&theme=tokyonight&hide_border=true" alt="BunkMeter repository card"/>
-    </picture>
-  </a>
-</div>
-
-### A closer look
-
-| Project | What it does | Technologies |
-|---|---|---|
-| [Attendify](https://github.com/vipinpra09/Attendify) | Role-based college attendance platform for admins, teachers, and students, with attendance reports and dashboards. | Java 17, Spring Boot, Spring Security, JWT, PostgreSQL, React, TypeScript |
-| [AirPilot AI](https://github.com/vipinpra09/AirPilot-AI) | Environmental intelligence platform combining air-quality data, forecasts, explainable guidance, and a Gemini-powered assistant. | React, Node.js, Express, PostgreSQL, Gemini, OpenAQ, Open-Meteo |
-| [SafeSense AI](https://github.com/vipinpra09/safesense-ai) | AI-assisted emergency and safety platform with location-aware support and interactive maps. | JavaScript, Node.js, Express, Gemini, Maps API, Vercel |
-| [BunkMeter](https://github.com/vipinpra09/BunkMeter) | Lightweight, no-login attendance calculator for tracking attendance percentage and lecture-bunk limits. | HTML, CSS, JavaScript |
-
-<p align="center"><a href="https://github.com/vipinpra09?tab=repositories"><img src="https://img.shields.io/badge/VIEW_ALL_REPOSITORIES-161B22?style=for-the-badge&logo=github&logoColor=white" alt="View all repositories"/></a></p>
-
----
-
 ## 📖 Learning roadmap
 
 | Topic | Current direction |
@@ -230,12 +183,6 @@ I enjoy engineering useful software, understanding how systems work behind the s
     <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=vipinpra09&theme=tokyonight&hide_border=true"/>
     <source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=vipinpra09&theme=default&hide_border=true"/>
     <img width="49%" src="https://streak-stats.demolab.com?user=vipinpra09&theme=tokyonight&hide_border=true" alt="GitHub contribution streak"/>
-  </picture>
-  <br/>
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vipinpra09&layout=compact&langs_count=8&theme=tokyonight&hide_border=true"/>
-    <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=vipinpra09&layout=compact&langs_count=8&theme=default&hide_border=true"/>
-    <img width="60%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=vipinpra09&layout=compact&langs_count=8&theme=tokyonight&hide_border=true" alt="Most used languages"/>
   </picture>
 </div>
 
