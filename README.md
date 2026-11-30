@@ -6,6 +6,7 @@
   <br/><br/>
   <a href="https://vipin-prajapati-portfolio.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-0D1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
   <a href="https://www.linkedin.com/in/vipinprajapati7348/"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="https://leetcode.com/u/vipinpra09/"><img src="https://img.shields.io/badge/LEETCODE-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
   <a href="mailto:vipinpra7348@gmail.com"><img src="https://img.shields.io/badge/EMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
   <a href="https://github.com/vipinpra09"><img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </div>
@@ -248,6 +249,18 @@ I enjoy engineering useful software, understanding how systems work behind the s
   </picture>
 </div>
 
+### 🧩 LeetCode & DSA stats
+
+<div align="center">
+  <a href="https://leetcode.com/u/vipinpra09/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://leetcard.jacoblin.cool/vipinpra09?theme=dark&font=JetBrains%20Mono&ext=heatmap"/>
+      <source media="(prefers-color-scheme: light)" srcset="https://leetcard.jacoblin.cool/vipinpra09?theme=light&font=JetBrains%20Mono&ext=heatmap"/>
+      <img src="https://leetcard.jacoblin.cool/vipinpra09?theme=dark&font=JetBrains%20Mono&ext=heatmap" alt="Vipin Prajapati LeetCode stats"/>
+    </picture>
+  </a>
+</div>
+
 ---
 
 <div align="center">
@@ -258,7 +271,7 @@ I enjoy engineering useful software, understanding how systems work behind the s
   <br/>
   **Thanks for stopping by!** Open to collaborating on Java backend, full-stack, and AI/ML projects.
   <br/>
-  <sub><a href="https://vipin-prajapati-portfolio.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/vipinprajapati7348/">LinkedIn</a> · <a href="mailto:vipinpra7348@gmail.com">Email</a></sub>
+  <sub><a href="https://vipin-prajapati-portfolio.vercel.app/">Portfolio</a> · <a href="https://www.linkedin.com/in/vipinprajapati7348/">LinkedIn</a> · <a href="https://leetcode.com/u/vipinpra09/">LeetCode</a> · <a href="mailto:vipinpra7348@gmail.com">Email</a></sub>
   <br/><br/>
   <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=130&section=footer&color=0:081B29,45:123C69,100:2A6F97" alt="Profile footer"/>
 </div>
