@@ -37,8 +37,6 @@
 
 ## 👨‍💻 About Me
 
-<img align="right" width="290" src="https://user-images.githubusercontent.com/74038190/212284115-f47cd8ff-2ffb-4b04-b5bf-4d1c14c0247f.gif" alt="Developer coding animation"/>
-
 I'm **Vipin Prajapati**, a **B.Tech CSE (AI & ML)** undergraduate (2025–2029) who enjoys engineering reliable backend systems and practical AI-powered software.
 
 - 🎓 **Education:** B.Tech in Computer Science & Engineering (AI & ML)
