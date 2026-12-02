@@ -47,14 +47,6 @@ I'm **Vipin Prajapati**, a **B.Tech CSE (AI & ML)** undergraduate (2025–2029) 
 
 <br clear="right"/>
 
-```yaml
-vipin:
-  role: Backend & AI/ML Developer
-  core_stack: [Java, Spring Boot, Python, PostgreSQL]
-  currently_exploring: [Spring Security, System Design, LLM Agents]
-  mindset: "Understand the fundamentals. Build the solution. Test the details. Keep improving."
-```
-
 <div align="center">
   <img src="https://capsule-render.vercel.app/api?type=rect&height=3&section=header&color=0:00C6FF,50:0072FF,100:7F00FF" width="100%" alt="Blue purple section divider"/>
 </div>
@@ -74,18 +66,6 @@ vipin:
       <h3>🤖 AI & Machine Learning</h3>
       <p>Python · NumPy · Pandas · Scikit-learn · Generative AI · LLMs</p>
       <p><sub>Learning data workflows, ML fundamentals, model evaluation, and AI-powered applications.</sub></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>🧩 Problem Solving</h3>
-      <p>Java · DSA · OOP · Algorithms</p>
-      <p><sub>Improving logical thinking, coding consistency, and software fundamentals.</sub></p>
-    </td>
-    <td width="50%" valign="top">
-      <h3>🚀 Building & Shipping</h3>
-      <p>Git · GitHub · Postman · Docker · Vercel</p>
-      <p><sub>Taking projects from local development to deployment and iteration.</sub></p>
     </td>
   </tr>
 </table>
