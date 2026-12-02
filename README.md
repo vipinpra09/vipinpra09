@@ -60,13 +60,10 @@ I'm **Vipin Prajapati**, a **B.Tech CSE (AI & ML)** undergraduate (2025–2029) 
     <td width="50%" valign="top">
       <h3>☕ Backend Engineering</h3>
       <p>Java · Spring Boot · Hibernate · REST APIs · Spring Security · PostgreSQL</p>
-      <p><sub>Building maintainable APIs, database-backed applications, and secure backend services.</sub></p>
     </td>
     <td width="50%" valign="top">
       <h3>🤖 AI & Machine Learning</h3>
       <p>Python · NumPy · Pandas · Scikit-learn · Generative AI · LLMs</p>
-      <p><sub>Learning data workflows, ML fundamentals, model evaluation, and AI-powered applications.</sub></p>
-    </td>
   </tr>
 </table>
 
