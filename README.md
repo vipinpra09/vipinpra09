@@ -44,7 +44,7 @@
 
 ---
 
-## ⚡ What I'm focused on
+## What I'm focused on
 
 <table>
   <tr>
@@ -53,14 +53,14 @@
       <p>Java · Spring Boot · Hibernate · REST APIs · Spring Security · PostgreSQL</p>
     </td>
     <td width="50%" valign="top">
-      <h3>🤖 AI & Machine Learning</h3>
+      <h3>AI & Machine Learning</h3>
       <p>Python · NumPy · Pandas · Scikit-learn · Generative AI · LLMs</p>
   </tr>
 </table>
 
 ---
 
-## 🧑‍💻 Technology toolbox
+## Technology toolbox
 
 <div align="center">
 
@@ -127,7 +127,7 @@
   <img src="https://capsule-render.vercel.app/api?type=rect&height=3&section=header&color=0:00C6FF,50:0072FF,100:7F00FF" width="100%" alt="Blue purple section divider"/>
 </div>
 
-## 📖 Learning roadmap
+## Learning roadmap
 
 | Topic | Current direction |
 |---|---|
@@ -141,7 +141,7 @@
 
 ---
 
-## 📈 GitHub dashboard
+## GitHub dashboard
 
 <div align="center">
   <picture>
@@ -166,7 +166,7 @@
   </picture>
 </div>
 
-### 🧩 LeetCode & DSA stats
+### LeetCode & DSA stats
 
 <div align="center">
   <a href="https://leetcode.com/u/vipinpra09/">
