@@ -35,15 +35,6 @@
 
 ---
 
-## 👨‍💻 About Me
-
-I'm **Vipin Prajapati**, a **B.Tech CSE (AI & ML)** undergraduate (2025–2029) who enjoys engineering reliable backend systems and practical AI-powered software.
-
-- 🎓 **Education:** B.Tech in Computer Science & Engineering (AI & ML)
-- 🔭 **Building:** Scalable **Java & Spring Boot** REST APIs and full-stack web apps
-- 🌱 **Exploring:** **Machine Learning, Generative AI, LLMs, and AI Agents**
-- 🧠 **Practising:** **Data Structures & Algorithms** in Java to sharpen problem solving
-- 🤝 **Open to:** Backend / AI-ML internships, open-source, and collaborative builds
 
 <br clear="right"/>
 
