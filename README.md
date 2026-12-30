@@ -49,7 +49,7 @@
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>☕ Backend Engineering</h3>
+      <h3>Backend Engineering</h3>
       <p>Java · Spring Boot · Hibernate · REST APIs · Spring Security · PostgreSQL</p>
     </td>
     <td width="50%" valign="top">
